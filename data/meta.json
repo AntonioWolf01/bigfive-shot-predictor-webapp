@@ -1,7 +1,7 @@
 {
  "season": "2026/27",
- "updated": "2026-12-07",
- "last_match": "2026-12-06",
+ "updated": "2026-12-18",
+ "last_match": "2026-12-14",
  "phi": 1.6127,
  "leagues": [
   {
@@ -22,7 +22,8 @@
     11,
     12,
     13,
-    14
+    14,
+    15
    ],
    "played_weeks": [
     1,
@@ -37,12 +38,14 @@
     10,
     11,
     12,
-    13
+    13,
+    14,
+    15
    ],
-   "upcoming": 15,
-   "matches": 140,
-   "upcoming_matches": 10,
-   "predicted": 137
+   "upcoming": 16,
+   "matches": 150,
+   "upcoming_matches": 0,
+   "predicted": 147
   },
   {
    "div": "SP1",
@@ -64,8 +67,8 @@
     13,
     14,
     15,
-    23,
-    24
+    16,
+    23
    ],
    "played_weeks": [
     1,
@@ -83,12 +86,13 @@
     13,
     14,
     15,
+    16,
     23
    ],
-   "upcoming": 25,
-   "matches": 151,
-   "upcoming_matches": 1,
-   "predicted": 148
+   "upcoming": 24,
+   "matches": 162,
+   "upcoming_matches": 0,
+   "predicted": 158
   },
   {
    "div": "I1",
@@ -108,7 +112,8 @@
     11,
     12,
     13,
-    14
+    14,
+    15
    ],
    "played_weeks": [
     1,
@@ -124,53 +129,18 @@
     11,
     12,
     13,
-    14
+    14,
+    15
    ],
-   "upcoming": 15,
-   "matches": 140,
-   "upcoming_matches": 2,
-   "predicted": 140
+   "upcoming": 16,
+   "matches": 150,
+   "upcoming_matches": 0,
+   "predicted": 150
   },
   {
    "div": "D1",
    "name": "Bundesliga",
    "logo": "logos/leagues/D1.png",
-   "weeks": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "played_weeks": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11
-   ],
-   "upcoming": 13,
-   "matches": 108,
-   "upcoming_matches": 9,
-   "predicted": 105
-  },
-  {
-   "div": "F1",
-   "name": "Ligue 1",
-   "logo": "logos/leagues/F1.png",
    "weeks": [
     1,
     2,
@@ -205,6 +175,47 @@
    "matches": 117,
    "upcoming_matches": 0,
    "predicted": 114
+  },
+  {
+   "div": "F1",
+   "name": "Ligue 1",
+   "logo": "logos/leagues/F1.png",
+   "weeks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "played_weeks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "upcoming": 15,
+   "matches": 126,
+   "upcoming_matches": 0,
+   "predicted": 123
   }
  ]
 }
