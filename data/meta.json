@@ -1,7 +1,7 @@
 {
  "season": "2026/27",
- "updated": "2026-12-18",
- "last_match": "2026-12-14",
+ "updated": "2026-12-19",
+ "last_match": "2026-12-18",
  "phi": 1.6127,
  "leagues": [
   {
@@ -133,11 +133,12 @@
     12,
     13,
     14,
-    15
+    15,
+    16
    ],
    "upcoming": 17,
    "matches": 160,
-   "upcoming_matches": 10,
+   "upcoming_matches": 8,
    "predicted": 160
   },
   {
@@ -173,11 +174,12 @@
     10,
     11,
     12,
-    13
+    13,
+    14
    ],
    "upcoming": 15,
    "matches": 126,
-   "upcoming_matches": 9,
+   "upcoming_matches": 8,
    "predicted": 123
   },
   {
