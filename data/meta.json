@@ -1,7 +1,7 @@
 {
  "season": "2026/27",
- "updated": "2026-12-19",
- "last_match": "2026-12-18",
+ "updated": "2026-12-20",
+ "last_match": "2026-12-19",
  "phi": 1.6127,
  "leagues": [
   {
@@ -41,11 +41,12 @@
     12,
     13,
     14,
-    15
+    15,
+    16
    ],
    "upcoming": 17,
    "matches": 160,
-   "upcoming_matches": 10,
+   "upcoming_matches": 5,
    "predicted": 157
   },
   {
@@ -69,6 +70,7 @@
     14,
     15,
     16,
+    17,
     23,
     24
    ],
@@ -89,11 +91,12 @@
     14,
     15,
     16,
+    17,
     23
    ],
    "upcoming": 25,
    "matches": 172,
-   "upcoming_matches": 10,
+   "upcoming_matches": 6,
    "predicted": 168
   },
   {
@@ -138,7 +141,7 @@
    ],
    "upcoming": 17,
    "matches": 160,
-   "upcoming_matches": 8,
+   "upcoming_matches": 5,
    "predicted": 160
   },
   {
@@ -179,7 +182,7 @@
    ],
    "upcoming": 15,
    "matches": 126,
-   "upcoming_matches": 8,
+   "upcoming_matches": 3,
    "predicted": 123
   },
   {
